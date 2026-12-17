@@ -39,4 +39,4 @@ I design these projects and build them with Claude Code. I check the work with t
 
 ## What I'm looking for
 
-An early-career AI Engineer or Applied AI Engineer role in Dallas–Fort Worth. Email is the best way to reach me.
+An early-career AI Engineer or Applied AI Engineer role in Dallas–Fort Worth.
