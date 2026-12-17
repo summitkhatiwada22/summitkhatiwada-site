@@ -2,7 +2,7 @@
 layout: page
 title: tracker
 permalink: /tracker/
-nav: true
+nav: false
 nav_order: 2
 description: Live data from the AI Compute Tracker — GPU pricing, hyperscaler capex, and AI funding, updated daily.
 _styles: |

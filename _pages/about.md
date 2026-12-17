@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: MS Computer Science (AI) · MBA
+subtitle: AI Engineer · Dallas–Fort Worth
 
 profile:
   align: right
@@ -10,7 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>summitkhatiwada22@gmail.com</p>
-    <p>Frisco, TX</p>
+    <p>Dallas–Fort Worth, TX</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -26,20 +26,17 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I spend most of my time reading GPU spec sheets and SEC filings — trying to
-understand the AI infrastructure buildout from both sides at once, the
-technical and the financial. Most people covering this space are strong in
-one and weak in the other; I'd rather hold both.
+I'm an AI engineer in the Dallas–Fort Worth area. I build data and AI systems, and I like to test whether an idea really works before I trust it.
 
-That split isn't accidental — it's an MS in Computer Science (AI specialization) from Georgia Tech and an MBA from UIUC, on top of a BS in Computer Science from UNT.
+I have an MS in Computer Science (AI specialization) from Georgia Tech, an MBA from UIUC and a BS in Computer Science from UNT. I've also worked as a contract software developer at Nike, Cisco and Charles Schwab, building backend services in Go, Python and C#/.NET.
 
-That shows up in two things I'm building right now. [AI Compute
-Tracker](https://github.com/summitkhatiwada22/ai-compute-tracker) is a
-public, automated data tracker — GPU pricing, hyperscaler capex, AI funding
-— pulled straight from primary sources and updated daily, with the real
-limitations of the data stated plainly instead of glossed over. [Marginal
-Intelligence](https://themarginalintelligence.substack.com) is where I
-write about what the numbers actually mean.
+## What I've built
 
-Outside of that, I'm generally happiest debugging something at 2am or
-arguing with a spreadsheet. Based in Frisco, TX — feel free to reach out.
+- [**seasonal-tiering-poc**](/projects/2_seasonal_tiering_poc/) is a pre-registered test of whether forecasting beats reactive auto-tiering for cloud archive storage. One policy came out 39–54% cheaper, but it failed a rule I had set in advance, and the write-up says so.
+- [**AI Compute Tracker**](/projects/1_ai_compute_tracker/) is a set of automated daily data pipelines (SEC EDGAR, GPU rental prices, AI funding) stored in DuckDB.
+
+I design these projects and build them with Claude Code. I check the work with tests and written-down rules, and each project page says how it was built.
+
+## What I'm looking for
+
+An early-career AI Engineer or Applied AI Engineer role in Dallas–Fort Worth. Email is the best way to reach me.

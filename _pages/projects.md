@@ -5,7 +5,6 @@ permalink: /projects/
 description: Things I've built, with how I tested them.
 nav: true
 nav_order: 1
-display_categories: [projects]
 horizontal: false
 ---
 
