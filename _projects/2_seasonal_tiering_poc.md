@@ -3,6 +3,7 @@ layout: page
 title: seasonal-tiering-poc
 description: A pre-registered test of whether forecasting seasonal demand beats reactive auto-tiering for cloud archive storage.
 importance: 1
+img: assets/img/project_images/seasonal-tiering-poc-cover.png
 related_publications: false
 ---
 
