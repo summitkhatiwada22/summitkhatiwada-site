@@ -4,7 +4,7 @@ title: AI Compute Tracker
 description: A free, fully-automated daily tracker of GPU pricing, hyperscaler capex, and AI funding — pulled straight from primary sources.
 img: assets/img/project_images/ai-compute-tracker-cover.png
 importance: 1
-category: work
+category: projects
 related_publications: false
 ---
 

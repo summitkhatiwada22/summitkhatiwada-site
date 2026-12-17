@@ -3,7 +3,7 @@ layout: page
 _styles: ".post-title { display: none; }"
 title: newsletter
 permalink: /newsletter/
-nav: true
+nav: false
 nav_order: 4
 ---
 

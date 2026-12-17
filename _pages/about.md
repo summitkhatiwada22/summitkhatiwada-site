@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: MS in AI · MBA · CS
+subtitle: MS Computer Science (AI) · MBA
 
 profile:
   align: right
@@ -16,12 +16,12 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
-  enabled: true # includes a list of news items
+  enabled: false # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
   limit: 5 # leave blank to include all the news in the `_news` folder
 
 latest_posts:
-  enabled: true
+  enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
@@ -31,7 +31,7 @@ understand the AI infrastructure buildout from both sides at once, the
 technical and the financial. Most people covering this space are strong in
 one and weak in the other; I'd rather hold both.
 
-That split isn't accidental — it's an MS in AI from Georgia Tech and an MBA from UIUC, on top of a CS background before that.
+That split isn't accidental — it's an MS in Computer Science (AI specialization) from Georgia Tech and an MBA from UIUC, on top of a BS in Computer Science from UNT.
 
 That shows up in two things I'm building right now. [AI Compute
 Tracker](https://github.com/summitkhatiwada22/ai-compute-tracker) is a
