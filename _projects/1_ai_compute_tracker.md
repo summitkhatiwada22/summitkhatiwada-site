@@ -2,7 +2,7 @@
 layout: page
 title: AI Compute Tracker
 description: Automated daily data pipelines for GPU rental prices, hyperscaler capex and AI funding, stored in DuckDB.
-img: assets/img/project_images/ai-compute-tracker-cover.png
+img: assets/img/project_images/ai-compute-tracker-card.png
 importance: 2
 category: projects
 related_publications: false

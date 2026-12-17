@@ -24,11 +24,6 @@ latest_posts:
   enabled: false
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
-_styles: |
-  .proj { margin: 0 0 1.4rem 0; padding-left: 1rem; border-left: 3px solid var(--global-theme-color); }
-  .proj .proj-name { font-weight: 600; font-size: 1.15rem; }
-  .proj p { margin: 0.25rem 0 0.4rem 0; }
-  .proj .proj-links { font-size: 0.95rem; margin: 0; }
 
 ---
 
@@ -38,16 +33,16 @@ I have an MS in Computer Science (AI specialization) from Georgia Tech, an MBA f
 
 ## What I've built
 
-<div class="proj">
-  <a class="proj-name" href="/projects/2_seasonal_tiering_poc/">seasonal-tiering-poc</a>
-  <p>A pre-registered test of whether forecasting beats reactive auto-tiering for cloud archive storage. One policy came out 39–54% cheaper, but it failed a rule I had set in advance, and the write-up says so.</p>
-  <p class="proj-links"><a href="/projects/2_seasonal_tiering_poc/">Write-up</a> · <a href="https://github.com/summitkhatiwada22/seasonal-tiering-poc">Code on GitHub</a></p>
+<div style="margin: 0 0 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--global-theme-color);">
+  <a style="font-weight: 600; font-size: 1.2rem;" href="/projects/2_seasonal_tiering_poc/">seasonal-tiering-poc</a>
+  <p style="margin: 0.3rem 0 0.5rem 0;">A pre-registered test of whether forecasting beats reactive auto-tiering for cloud archive storage. One policy came out 39–54% cheaper, but it failed a rule I had set in advance, and the write-up says so.</p>
+  <p style="margin: 0; font-size: 0.95rem;"><a href="/projects/2_seasonal_tiering_poc/">Write-up</a> · <a href="https://github.com/summitkhatiwada22/seasonal-tiering-poc">Code on GitHub</a></p>
 </div>
 
-<div class="proj">
-  <a class="proj-name" href="/projects/1_ai_compute_tracker/">AI Compute Tracker</a>
-  <p>Automated daily data pipelines (SEC EDGAR, GPU rental prices, AI funding) stored in DuckDB.</p>
-  <p class="proj-links"><a href="/projects/1_ai_compute_tracker/">Write-up</a> · <a href="https://github.com/summitkhatiwada22/ai-compute-tracker">Code on GitHub</a></p>
+<div style="margin: 0 0 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--global-theme-color);">
+  <a style="font-weight: 600; font-size: 1.2rem;" href="/projects/1_ai_compute_tracker/">AI Compute Tracker</a>
+  <p style="margin: 0.3rem 0 0.5rem 0;">Automated daily data pipelines (SEC EDGAR, GPU rental prices, AI funding) stored in DuckDB.</p>
+  <p style="margin: 0; font-size: 0.95rem;"><a href="/projects/1_ai_compute_tracker/">Write-up</a> · <a href="https://github.com/summitkhatiwada22/ai-compute-tracker">Code on GitHub</a></p>
 </div>
 
 I design these projects and build them with Claude Code. I check the work with tests and written-down rules, and each project page says how it was built.
